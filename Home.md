@@ -94,4 +94,16 @@ Some terminals (e.g. Bash) follow `emacs` keybindings by default.
     Add Neovide / Neovim into right mouse click menu.
 
 
+================
+=== Register ===
+================
+`<C-r>`
+    The following sequence will do what you want, given an already selected block of text:
+    - `y` (yank the selected text, into the `"` register by default)
+    - `/` (enter search mode)
+    - `\` `V`) (optional, enter "very no magic" mode*)
+    - `C-r` `"` (insert text from `"` register)
+    - `<CR>` (Engage!)
+    - "very no magic" mode interprets the following text as plain text instead of as a regex. note however that `\` and `/` are still special and will have to be handled in other ways. If the text does not have any characters considered special, you can skip this step.
+
 ```
