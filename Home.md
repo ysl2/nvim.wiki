@@ -1,3 +1,9 @@
+The `master` branch is based on `coc.nvim`.
+
+The `dev` branch is based on `built-in lsp`.
+
+The screenshot below comes from the `dev` branch.
+
 ![image](https://user-images.githubusercontent.com/39717545/211207046-c57a1d14-3fd3-4127-8ccf-b3d9d9b647b9.png)
 
 ```
