@@ -1,8 +1,6 @@
-The `master` branch is based on `coc.nvim`.
+I think the config is clean enough. It only contains a main file (`lua/ysl/init.lua`) and some branch file (`lua/ysl/**/*.lua`).
 
-The `dev` branch is based on `built-in lsp`.
-
-The screenshot below comes from the `dev` branch.
+I don't like mapping too much keys. So I tried my best to keep the original key bindings and use more ex commands.
 
 ![image](https://user-images.githubusercontent.com/39717545/211207046-c57a1d14-3fd3-4127-8ccf-b3d9d9b647b9.png)
 
