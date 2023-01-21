@@ -1,11 +1,18 @@
-```lua
-vim.g.neovide_cursor_animation_length = 0
+`lua/ysl/secret.lua`
 
-vim.g.everforest_transparent_background = 2
+```lua
+local M = {}
+
+M.colorscheme = { 'catppuccin/nvim', name = 'catppuccin', config = function() vim.cmd('colorscheme catppuccin') end }
+
+vim.g.neovide_cursor_animation_length = 0
 local x = 0.7 -- The larger, the more opaque. Use 0.6 for README.md
 vim.g.neovide_transparency = x
-vim.opt.winblend = 100 * (1 - x)
-require('nvim-transparent').setup({
+vim.cmd(('set winblend=%s'):format(100 * (1 - x)))
+
+M.transparent = {
   enable = true
-})
+}
+
+return M
 ```
