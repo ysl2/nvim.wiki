@@ -117,4 +117,6 @@ Some terminals (e.g. Bash) follow `emacs` keybindings by default.
     - "very no magic" mode interprets the following text as plain text instead of as a regex. note however that `\` and `/` are still special and will have to be handled in other ways. If the text does not have any characters considered special, you can skip this step.
 `"_d`
     Delete without saving last things into register.
+`:reg`
+    Show registers list.
 ```
