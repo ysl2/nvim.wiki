@@ -1,6 +1,11 @@
 ## Windows
 
-1. Install `powershell 7` via microsoft store (and optional link the `pwsh.exe` to desktop for daily use).
+1. Install `powershell 7` via microsoft store
+
+   ```
+   # Add path below to $PATH, and keep it in front of the original powershell to replace the original powershell.
+   C:\Program Files\WindowsApps\Microsoft.PowerShell_7.3.2.0_x64__8wekyb3d8bbwe
+   ```
 
 2. Install necessary visual studio clang dependencies:
 
