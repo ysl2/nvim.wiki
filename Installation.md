@@ -1,5 +1,4 @@
-Windows:
-git, python, nodejs, yarn, cmake, clang
+## Windows:
 
 1. python
 
