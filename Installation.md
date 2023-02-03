@@ -1,6 +1,8 @@
 ## Windows:
 
-1. python
+1. git
+
+2. python
 
    ```
    Install python.exe from https://python.org
@@ -10,19 +12,19 @@
    C:\Users\aaba\AppData\Local\Programs\Python\Python311\Scripts
    ```
 
-2. nodejs
+3. nodejs
 
    ```
    choco install nodejs
    ```
 
-3. yarn
+4. yarn
 
    ```
    choco install yarn
    ```
 
-4. cmake
+5. cmake
   
    ```
    choco install cmake
@@ -31,7 +33,7 @@
    C:\Program Files\CMake\bin
    ```
 
-5. clang
+6. clang
 
    Install via visual studio installer
 
