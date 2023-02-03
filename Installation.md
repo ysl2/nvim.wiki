@@ -2,7 +2,7 @@
 
 1. Install `powershell 7` via microsoft store (and optional link the `pwsh.exe` to desktop).
 
-2. Install dependencies via choco.
+2. Install dependencies via choco:
 
    ```
    choco install git python nodejs yarn fzf ripgrep cmake llvm
