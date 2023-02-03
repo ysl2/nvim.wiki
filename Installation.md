@@ -4,6 +4,7 @@
 
    ```
    choco install git python nodejs yarn fzf ripgrep cmake
+
    # Add cmake to $PATH
    C:\Program Files\CMake\bin
    ```
