@@ -1,4 +1,4 @@
-## Windows:
+## Windows
 
 1. Install via chocolatey
 
