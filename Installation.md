@@ -1,6 +1,6 @@
 ## Windows
 
-1. Install `powershell 7` via microsoft store (and optional link the `pwsh.exe` to desktop).
+1. Install `powershell 7` via microsoft store (and optional link the `pwsh.exe` to desktop for daily use).
 
 2. Install dependencies via choco:
 
