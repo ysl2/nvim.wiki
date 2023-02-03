@@ -1,6 +1,6 @@
 ## Windows:
 
-1. git
+1. git, fzf, ripgrep
 2. python
    ```
    Install python.exe from https://python.org
