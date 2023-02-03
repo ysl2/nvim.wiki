@@ -1,6 +1,6 @@
 ## Windows:
 
-1. Install by choco
+1. Install by chocolatey
 
    ```
    choco install git python nodejs yarn fzf ripgrep cmake
