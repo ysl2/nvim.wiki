@@ -1,10 +1,14 @@
 ## Windows
 
-```
-choco install git python nodejs yarn fzf ripgrep cmake llvm
+1. Install `powershell 7` via microsoft store (and optional link the `pwsh.exe` to desktop).
 
-# Add cmake to $PATH
-C:\Program Files\CMake\bin
+2. Install dependencies via choco.
 
-pip install pynvim
-```
+   ```
+   choco install git python nodejs yarn fzf ripgrep cmake llvm
+
+   # Add cmake to $PATH
+   C:\Program Files\CMake\bin
+
+   pip install pynvim
+   ```
