@@ -7,6 +7,8 @@
 
    # Add cmake to $PATH
    C:\Program Files\CMake\bin
+
+   pip install pynvim
    ```
 
 2. Manually install clang via visual studio installer
