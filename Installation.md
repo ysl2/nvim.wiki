@@ -7,7 +7,7 @@
 2. Install dependencies via choco:
 
    ```
-   choco install powershell-core git python nodejs yarn fzf ripgrep cmake llvm
+   choco install powershell-core neovim neovide git python nodejs yarn fzf ripgrep cmake llvm
 
    # Add cmake to $PATH
    C:\Program Files\CMake\bin
