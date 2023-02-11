@@ -119,4 +119,11 @@ Some terminals (e.g. Bash) follow `emacs` keybindings by default.
     Delete without saving last things into register.
 `:reg`
     Show registers list.
+
+
+===================
+=== Normal Mode ===
+===================
+`r<CR>`
+    split a line by inserting a <CR>.
 ```
