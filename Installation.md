@@ -12,5 +12,5 @@
    # Add cmake to $PATH
    C:\Program Files\CMake\bin
 
-   pip install pynvim
+   pip install pynvim flake8 flake8-annotations black
    ```
