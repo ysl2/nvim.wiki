@@ -1,6 +1,6 @@
 ## Windows
 
-1. Install necessary visual studio clang dependencies:
+1. Install necessary visual studio clang dependencies by visual studio installer:
 
    ![image](https://user-images.githubusercontent.com/39717545/216550486-9b4b9b11-3342-4f65-9ed8-9724106e19e4.png)
 
