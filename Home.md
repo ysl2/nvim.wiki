@@ -86,6 +86,12 @@ Some terminals (e.g. Bash) follow `emacs` keybindings by default.
     Write current file using sudo.
 `:set ff=unix`, `:set ff=dos`, `:set ff=mac`
     Set file format to LF or CRLF.
+`put = execute('messages')`
+    Put `:messages` text into buffer.
+`:let @+ = execute('messages')`
+    Put `:messages` text into `+` register.
+`:redir @<register><CR>:messages<CR>:redir END<CR>`
+    Redirect `:messages` to `<register>` register. Ref: https://gist.github.com/romainl/eae0a260ab9c135390c30cd370c20cd7
 
 
 ================
