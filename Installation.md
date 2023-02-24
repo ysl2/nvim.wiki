@@ -9,8 +9,10 @@
    ```
    choco install powershell-core neovim neovide git python nodejs yarn fzf ripgrep cmake llvm
 
-   # Add cmake to $PATH
+   # Add these paths to $PATH
    C:\Program Files\CMake\bin
+   C:\Python311
+   C:\Python311\Scripts
 
    pip install pynvim flake8 flake8-annotations black
    ```
