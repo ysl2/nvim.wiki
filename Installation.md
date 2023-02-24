@@ -15,5 +15,5 @@
    C:\Python311\Scripts
    C:\Program Files\PowerShell\7
 
-   pip install pynvim flake8 flake8-annotations black
+   pip install pynvim flake8 flake8-annotations black sourcery
    ```
