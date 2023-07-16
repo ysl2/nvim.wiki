@@ -17,3 +17,11 @@
 
    pip install pynvim flake8 flake8-annotations black sourcery
    ```
+
+## Linux
+
+1. Firenvim
+
+   `chrome://extensions/shortcuts`
+
+   ![image](https://github.com/ysl2/nvim/assets/39717545/07a47af6-c3df-462e-8367-0215776acb97)
