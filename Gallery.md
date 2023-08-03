@@ -1,4 +1,4 @@
-![image](https://github.com/ysl2/nvim/assets/39717545/d237118f-4f7b-4e73-b0c7-985e945dddb7)
+![image](https://github.com/ysl2/nvim/assets/39717545/421eb677-2c4a-4f36-9bee-45cfe73db37e)
 
 ![image](https://user-images.githubusercontent.com/39717545/221358791-ed9034b2-912b-47a2-9988-b5732789a007.png)
 
