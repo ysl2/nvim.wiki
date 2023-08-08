@@ -1,3 +1,5 @@
+https://arkadiuszchmura.com/posts/stop-perfecting-your-config/
+
 I think the config is clean enough. It only contains a main file (`lua/ysl/init.lua`) and some branch file (`lua/ysl/**/*.lua`).
 
 I don't like mapping too much keys. So I tried my best to keep the original key bindings and use more ex commands.
